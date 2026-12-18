@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://batchin.tech"><img src="https://img.shields.io/badge/Production%20Cloud-batchin.tech-blue?style=flat-square&logo=googlechrome&logoColor=white" alt="BatchIn Platform" /></a>
   <a href="https://github.com/aw3703/batchin-public"><img src="https://img.shields.io/badge/Flagship-BatchIn%20Public-orange?style=flat-square&logo=github" alt="BatchIn Repo" /></a>
-  <a href="https://sepolia.basescan.org/address/0x742d35Cc6634C0532925a3b844Bc454e4438f44e"><img src="https://img.shields.io/badge/VaaS-Base%20L2%20Attestation-0052FF?style=flat-square&logo=ethereum&logoColor=white" alt="Base L2" /></a>
+  <a href="https://batchin.tech/en/verify"><img src="https://img.shields.io/badge/VaaS-Base%20L2%20Attestation-0052FF?style=flat-square&logo=ethereum&logoColor=white" alt="Base L2" /></a>
   <a href="https://api.batchin.tech/openapi.json"><img src="https://img.shields.io/badge/API-OpenAPI%203.1-green?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI" /></a>
 </p>
 
@@ -38,22 +38,21 @@ I architect and build mission-critical AI systems operating at the intersection 
 
 [![Stars](https://img.shields.io/github/stars/aw3703/batchin-public?style=for-the-badge&logo=github&color=ff7b00)](https://github.com/aw3703/batchin-public/stargazers)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge)](https://github.com/aw3703/batchin-public/blob/main/LICENSE)
-[![CI Gate](https://img.shields.io/github/actions/workflow/status/aw3703/core/launch-gate.yml?branch=main&label=CI%20Gate&style=for-the-badge)](https://github.com/aw3703/core/actions)
-[![Next.js 16.4](https://img.shields.io/badge/Next.js-16.4-black?style=for-the-badge&logo=next.js&logoColor=white)](https://batchin.tech)
+[![CI Gate](https://img.shields.io/github/actions/workflow/status/aw3703/batchin-public/ci.yml?branch=main&label=CI%20Monorepo%20Gate&style=for-the-badge)](https://github.com/aw3703/batchin-public/actions/workflows/ci.yml)
+[![Next.js 16.5.2](https://img.shields.io/badge/Next.js-16.5.2-black?style=for-the-badge&logo=next.js&logoColor=white)](https://batchin.tech)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://api.batchin.tech)
 
 </div>
 
-### 📊 Production Reliability & Benchmark Matrix (500K Request Sample)
+### 📊 Core Capabilities & BatchIn-AltData Preview (`v0.2-dev`)
 
-| Dimension | Raw Cloud API (Direct) | BatchIn Hedged Routing Fabric | Systems Benefit |
-| :--- | :---: | :---: | :--- |
-| **P50 Latency (TTFT)** | `580 ms` | **`420 ms`** | **-27.6% (Fastest cluster hit)** |
-| **P99 TTFT (Time-To-First-Token)** | `3,200 ms` | **`890 ms`** | **-72.2% latency slash via speculative racing** |
-| **Gateway Timeout Rate (504s)** | `3.15%` | **`0.00%`** | **Zero tail dropouts; automatic provider failover** |
-| **Truncated JSON Failure Rate** | `5.40%` | **`0.00%`** | **100% repaired via streaming AST auto-healer** |
-| **Upstream Spoofing Detection** | `0% (Silent Fail)` | **`100% Trapped`** | **Canary inspector quarantines fraudulent vendors** |
-| **Audit & Non-Repudiation** | Plain text logs | **VaaS Merkle Proof** | **RFC 8032 Ed25519 signed on Base L2** |
+| Capability | Specification | Verification / Link |
+| :--- | :--- | :--- |
+| **Dual-Protocol Gateway** | Native OpenAI (`/v1/chat/completions`, `/v1/responses`) & Anthropic (`/v1/messages`) | [OpenAPI 3.1](https://api.batchin.tech/openapi.json) |
+| **Open-Source Frontier Models** | `kimi-k3.1-pro`, `minimax-m4`, `glm-5.4`, `deepseek-v4-pro`, `deepseek-v4.1-flash`, `qwen3.8-max` | [Live Catalog](https://batchin.tech/en/models) |
+| **Zero Data Retention (ZDR)** | Per-request `x-batchin-zdr: true` (`X-BatchIn-ZDR: enforced`, `Cache-Control: no-store`) | [Privacy Policy](https://batchin.tech/en/privacy) |
+| **VaaS Execution Receipts** | RFC 8032 Ed25519 cryptographic receipts for billable execution auditability | [Verify Receipt](https://batchin.tech/en/verify) |
+| **AltData Physical Benchmarks** | 7 procedural first-principles labs (`107/107` no-oracle solvable · `0/106` naive baseline) | [Benchmarks Preview](https://batchin.tech/en/benchmarks) |
 
 ---
 
@@ -148,8 +147,8 @@ I architect and build mission-critical AI systems operating at the intersection 
 
 [![GitHub Followers](https://img.shields.io/github/followers/aw3703?label=Followers&style=for-the-badge&logo=github&color=2563EB)](https://github.com/aw3703?tab=followers)
 [![Public Repos](https://img.shields.io/badge/Repositories-Public%20%26%20Verified-blue?style=for-the-badge&logo=github)](https://github.com/aw3703?tab=repositories)
-[![Launch Gate](https://img.shields.io/badge/CI%2FCD-100%25%20Passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/aw3703/core/actions)
-[![Uptime](https://img.shields.io/badge/Gateway%20Uptime-99.99%25-success?style=for-the-badge&logo=statuspal&logoColor=white)](https://batchin.tech)
+[![CI Gate](https://img.shields.io/github/actions/workflow/status/aw3703/batchin-public/ci.yml?branch=main&label=CI%20Gate&style=for-the-badge)](https://github.com/aw3703/batchin-public/actions)
+[![AltData Benchmarks](https://img.shields.io/badge/AltData-v0.2--dev%20Preview-111111?style=for-the-badge)](https://batchin.tech/en/benchmarks)
 
 </div>
 
