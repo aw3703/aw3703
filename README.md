@@ -27,8 +27,8 @@ Client SDKs, CLI, MCP Server, offline Ed25519 receipt verifiers, and the standal
 ```bash
 git clone https://github.com/aw3703/batchin-public.git
 cd batchin-public/benchmarks/altdata-sample
-python3 eval.py --mode reference   # 10/10 no-oracle system-identification reference
-python3 eval.py --mode naive       # 0/10 constant/naive baseline
+python3 run_eval.py --agent reference   # 10/10 no-oracle system-identification reference
+python3 run_eval.py --agent naive       # 0/10 constant/naive baseline
 ```
 
 ### Verified MCP Server on Glama
